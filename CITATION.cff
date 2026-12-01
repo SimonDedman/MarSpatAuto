@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "MarSpatAuto: automating marine spatiotemporal data acquisition and analysis"
+abstract: >-
+  Tools and proposal for automating the acquisition, processing, and analysis of the
+  environmental covariates that marine animal tagging and tracking studies routinely need,
+  so that this work requires minimal user input for any study.
+authors:
+  - family-names: Dedman
+    given-names: Simon
+    orcid: "https://orcid.org/0000-0002-9108-972X"
+    affiliation: "Florida International University"
+repository-code: "https://github.com/SimonDedman/MarSpatAuto"
+license: GPL-3.0-or-later
+keywords:
+  - spatial analysis
+  - marine data
+  - data acquisition
+  - automation
+  - R
