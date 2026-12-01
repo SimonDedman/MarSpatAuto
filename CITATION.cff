@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
+doi: "10.5281/zenodo.24731740"
 title: "MarSpatAuto: automating marine spatiotemporal data acquisition and analysis"
 abstract: >-
   Tools and proposal for automating the acquisition, processing, and analysis of the
